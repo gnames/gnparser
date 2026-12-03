@@ -281,7 +281,7 @@ FiliusFNoSpace <- 'f.'
 
 AuthorSuffix <- 'bis' / 'ter'
 
-AuthorPrefixGlued1 <- ("d" / 'O' / 'L' / 'M') Apostrophe
+AuthorPrefixGlued1 <- ("d" / "l" / 'O' / 'M') Apostrophe
 
 AuthorPrefixGlued2 <- ('Mc' / 'Mac') Apostrophe?
 

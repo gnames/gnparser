@@ -3560,6 +3560,16 @@ Authorship: d'Orbigny 1847
 {"parsed":true,"quality":1,"verbatim":"Rhynchonellidae d'Orbigny 1847","normalized":"Rhynchonellidae d'Orbigny 1847","canonical":{"stemmed":"Rhynchonellidae","simple":"Rhynchonellidae","full":"Rhynchonellidae"},"cardinality":1,"authorship":{"verbatim":"d'Orbigny 1847","normalized":"d'Orbigny 1847","year":"1847","authors":["d'Orbigny"],"originalAuth":{"authors":["d'Orbigny"],"year":{"year":"1847"}}},"details":{"uninomial":{"uninomial":"Rhynchonellidae","authorship":{"verbatim":"d'Orbigny 1847","normalized":"d'Orbigny 1847","year":"1847","authors":["d'Orbigny"],"originalAuth":{"authors":["d'Orbigny"],"year":{"year":"1847"}}}}},"words":[{"verbatim":"Rhynchonellidae","normalized":"Rhynchonellidae","wordType":"UNINOMIAL","start":0,"end":15},{"verbatim":"d'Orbigny","normalized":"d'Orbigny","wordType":"AUTHOR_WORD","start":16,"end":25},{"verbatim":"1847","normalized":"1847","wordType":"YEAR","start":26,"end":30}],"id":"f3b90050-32f2-5009-ae9d-705fc58e45c4","parserVersion":"test_version"}
 ```
 
+Name: Hesperoburhinus bistriatus vocifer (l'Herminier, 1837)
+
+Canonical: Hesperoburhinus bistriatus vocifer
+
+Authorship: (l'Herminier 1837)
+
+```json
+{"parsed":true,"quality":1,"verbatim":"Hesperoburhinus bistriatus vocifer (l'Herminier, 1837)","normalized":"Hesperoburhinus bistriatus vocifer (l'Herminier 1837)","canonical":{"stemmed":"Hesperoburhinus bistriat uocifer","simple":"Hesperoburhinus bistriatus vocifer","full":"Hesperoburhinus bistriatus vocifer"},"cardinality":3,"authorship":{"verbatim":"(l'Herminier, 1837)","normalized":"(l'Herminier 1837)","year":"1837","authors":["l'Herminier"],"originalAuth":{"authors":["l'Herminier"],"year":{"year":"1837"}}},"details":{"infraspecies":{"genus":"Hesperoburhinus","species":"bistriatus","infraspecies":[{"value":"vocifer","authorship":{"verbatim":"(l'Herminier, 1837)","normalized":"(l'Herminier 1837)","year":"1837","authors":["l'Herminier"],"originalAuth":{"authors":["l'Herminier"],"year":{"year":"1837"}}}}]}},"words":[{"verbatim":"Hesperoburhinus","normalized":"Hesperoburhinus","wordType":"GENUS","start":0,"end":15},{"verbatim":"bistriatus","normalized":"bistriatus","wordType":"SPECIES","start":16,"end":26},{"verbatim":"vocifer","normalized":"vocifer","wordType":"INFRASPECIES","start":27,"end":34},{"verbatim":"l'Herminier","normalized":"l'Herminier","wordType":"AUTHOR_WORD","start":36,"end":47},{"verbatim":"1837","normalized":"1837","wordType":"YEAR","start":49,"end":53}],"id":"7390844b-ce88-578c-aa1a-d8304d5ae65d","parserVersion":"test_version"}
+```
+
 Name: Rhynchonellidae d‘Orbigny 1847
 
 Canonical: Rhynchonellidae
