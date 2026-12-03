@@ -7,7 +7,7 @@
 }:
 buildGoModule rec {
   pname = "gnparser";
-  version = "v1.15.2";
+  version = "v1.15.3";
   date = "2026-12-03";
 
   src = lib.cleanSourceWith {

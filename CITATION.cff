@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "GNparser -- a powerful scientific names parser."
-version: v1.15.2
+version: v1.15.3
 authors:
   - family-names: "Mozzherin"
     given-names: "Dmitry"
