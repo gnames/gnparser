@@ -296,10 +296,10 @@ AuthorPrefix1 <- ('ab' / 'af' / 'al' / 'bis' / 'da' / 'der' / 'des' / 'den' / 'd
   ('von' (_ ('d.'/ 'dem'))?) / ('v' (_'d')?)) &_
 
 AuthorUpperChar <- [A-Z] / MiscodedChar /
-  [ÀÁÂÃÄÅÆĆČÇĐĎÈÉÊËÌÍÎÏİĶĹĽľŁłĺÑŅÒÓÔÕÖØŌŐŒŘŚŜŞŠÙÚÛÜÝŸŹŻŽƒǾȘȚ]
+  [ÀÁÂÃÄÅÆĆČÇĐĎÈÉÊËÌÍÎÏİĶĹĽľŁłĺÑŅÒÓÔÕÖØŌŐŒŘŚŜŞŠÙÚÛÜÝŸŹŻŽƒǾȘȚŴŶ]
 
 AuthorLowerChar <- [a-z] / MiscodedChar / Apostrophe /
-  [àáâãäåăæçèéêëếìíîïðñòóóôõöøùúûüýÿāăąćĉčďđēĕėęěğīĭİıĺľłńņňŏőœŕřśşšţťũūŭůűźżžſǎǔǧșțȳß]
+  [àáâãäåăæçèéêëếìíîïðñòóóôõöøùúûüýÿāăąćĉčďđēĕėęěğīĭİıĺľłńņňŏőœŕřśşšţťũūŭůűźżžſǎǔǧșțȳŵŷß]
 
 Year <- YearRange / YearApprox / YearWithParens / YearWithPage / YearWithDot /
   YearWithChar / YearNum

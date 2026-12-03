@@ -4971,6 +4971,16 @@ Authorship:
 {"parsed":true,"quality":2,"qualityWarnings":[{"quality":2,"warning":"Non-standard characters in canonical"}],"verbatim":"Rühlella","normalized":"Ruehlella","canonical":{"stemmed":"Ruehlella","simple":"Ruehlella","full":"Ruehlella"},"cardinality":1,"details":{"uninomial":{"uninomial":"Ruehlella"}},"words":[{"verbatim":"Rühlella","normalized":"Ruehlella","wordType":"UNINOMIAL","start":0,"end":8}],"id":"228b2714-3726-5ae8-b802-59bdbc8d20a6","parserVersion":"test_version"}
 ```
 
+Name: Grallaria milleri gilesi Salaman, Donegan & Prŷs-Jones, 2009
+
+Canonical: Grallaria milleri gilesi
+
+Authorship: Salaman, Donegan & Prŷs-Jones 2009
+
+```json
+{"parsed":true,"quality":1,"verbatim":"Grallaria milleri gilesi Salaman, Donegan \u0026 Prŷs-Jones, 2009","normalized":"Grallaria milleri gilesi Salaman, Donegan \u0026 Prŷs-Jones 2009","canonical":{"stemmed":"Grallaria miller giles","simple":"Grallaria milleri gilesi","full":"Grallaria milleri gilesi"},"cardinality":3,"authorship":{"verbatim":"Salaman, Donegan \u0026 Prŷs-Jones, 2009","normalized":"Salaman, Donegan \u0026 Prŷs-Jones 2009","year":"2009","authors":["Salaman","Donegan","Prŷs-Jones"],"originalAuth":{"authors":["Salaman","Donegan","Prŷs-Jones"],"year":{"year":"2009"}}},"details":{"infraspecies":{"genus":"Grallaria","species":"milleri","infraspecies":[{"value":"gilesi","authorship":{"verbatim":"Salaman, Donegan \u0026 Prŷs-Jones, 2009","normalized":"Salaman, Donegan \u0026 Prŷs-Jones 2009","year":"2009","authors":["Salaman","Donegan","Prŷs-Jones"],"originalAuth":{"authors":["Salaman","Donegan","Prŷs-Jones"],"year":{"year":"2009"}}}}]}},"words":[{"verbatim":"Grallaria","normalized":"Grallaria","wordType":"GENUS","start":0,"end":9},{"verbatim":"milleri","normalized":"milleri","wordType":"SPECIES","start":10,"end":17},{"verbatim":"gilesi","normalized":"gilesi","wordType":"INFRASPECIES","start":18,"end":24},{"verbatim":"Salaman","normalized":"Salaman","wordType":"AUTHOR_WORD","start":25,"end":32},{"verbatim":"Donegan","normalized":"Donegan","wordType":"AUTHOR_WORD","start":34,"end":41},{"verbatim":"Prŷs-Jones","normalized":"Prŷs-Jones","wordType":"AUTHOR_WORD","start":44,"end":54},{"verbatim":"2009","normalized":"2009","wordType":"YEAR","start":56,"end":60}],"id":"c9030160-4865-5d8b-984a-05038b4b1633","parserVersion":"test_version"}
+```
+
 ### Names with broken conversion between encodings
 
 Name: Macrotes cordovaria Guen�e 1857

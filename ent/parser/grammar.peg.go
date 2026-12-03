@@ -9119,7 +9119,7 @@ func (p *Engine) Init(options ...func(*Engine) error) error {
 			position, tokenIndex = position927, tokenIndex927
 			return false
 		},
-		/* 127 AuthorUpperChar <- <([A-Z] / MiscodedChar / ('À' / 'Á' / 'Â' / 'Ã' / 'Ä' / 'Å' / 'Æ' / 'Ć' / 'Č' / 'Ç' / 'Đ' / 'Ď' / 'È' / 'É' / 'Ê' / 'Ë' / 'Ì' / 'Í' / 'Î' / 'Ï' / 'İ' / 'Ķ' / 'Ĺ' / 'Ľ' / 'ľ' / 'Ł' / 'ł' / 'ĺ' / 'Ñ' / 'Ņ' / 'Ò' / 'Ó' / 'Ô' / 'Õ' / 'Ö' / 'Ø' / 'Ō' / 'Ő' / 'Œ' / 'Ř' / 'Ś' / 'Ŝ' / 'Ş' / 'Š' / 'Ù' / 'Ú' / 'Û' / 'Ü' / 'Ý' / 'Ÿ' / 'Ź' / 'Ż' / 'Ž' / 'ƒ' / 'Ǿ' / 'Ș' / 'Ț'))> */
+		/* 127 AuthorUpperChar <- <([A-Z] / MiscodedChar / ('À' / 'Á' / 'Â' / 'Ã' / 'Ä' / 'Å' / 'Æ' / 'Ć' / 'Č' / 'Ç' / 'Đ' / 'Ď' / 'È' / 'É' / 'Ê' / 'Ë' / 'Ì' / 'Í' / 'Î' / 'Ï' / 'İ' / 'Ķ' / 'Ĺ' / 'Ľ' / 'ľ' / 'Ł' / 'ł' / 'ĺ' / 'Ñ' / 'Ņ' / 'Ò' / 'Ó' / 'Ô' / 'Õ' / 'Ö' / 'Ø' / 'Ō' / 'Ő' / 'Œ' / 'Ř' / 'Ś' / 'Ŝ' / 'Ş' / 'Š' / 'Ù' / 'Ú' / 'Û' / 'Ü' / 'Ý' / 'Ÿ' / 'Ź' / 'Ż' / 'Ž' / 'ƒ' / 'Ǿ' / 'Ș' / 'Ț' / 'Ŵ' / 'Ŷ'))> */
 		func() bool {
 			position971, tokenIndex971 := position, tokenIndex
 			{
@@ -9534,6 +9534,20 @@ func (p *Engine) Init(options ...func(*Engine) error) error {
 					l1032:
 						position, tokenIndex = position976, tokenIndex976
 						if buffer[position] != rune('Ț') {
+							goto l1033
+						}
+						position++
+						goto l976
+					l1033:
+						position, tokenIndex = position976, tokenIndex976
+						if buffer[position] != rune('Ŵ') {
+							goto l1034
+						}
+						position++
+						goto l976
+					l1034:
+						position, tokenIndex = position976, tokenIndex976
+						if buffer[position] != rune('Ŷ') {
 							goto l971
 						}
 						position++
@@ -9548,1959 +9562,1973 @@ func (p *Engine) Init(options ...func(*Engine) error) error {
 			position, tokenIndex = position971, tokenIndex971
 			return false
 		},
-		/* 128 AuthorLowerChar <- <([a-z] / MiscodedChar / Apostrophe / ('à' / 'á' / 'â' / 'ã' / 'ä' / 'å' / 'ă' / 'æ' / 'ç' / 'è' / 'é' / 'ê' / 'ë' / 'ế' / 'ì' / 'í' / 'î' / 'ï' / 'ð' / 'ñ' / 'ò' / 'ó' / 'ó' / 'ô' / 'õ' / 'ö' / 'ø' / 'ù' / 'ú' / 'û' / 'ü' / 'ý' / 'ÿ' / 'ā' / 'ă' / 'ą' / 'ć' / 'ĉ' / 'č' / 'ď' / 'đ' / 'ē' / 'ĕ' / 'ė' / 'ę' / 'ě' / 'ğ' / 'ī' / 'ĭ' / 'İ' / 'ı' / 'ĺ' / 'ľ' / 'ł' / 'ń' / 'ņ' / 'ň' / 'ŏ' / 'ő' / 'œ' / 'ŕ' / 'ř' / 'ś' / 'ş' / 'š' / 'ţ' / 'ť' / 'ũ' / 'ū' / 'ŭ' / 'ů' / 'ű' / 'ź' / 'ż' / 'ž' / 'ſ' / 'ǎ' / 'ǔ' / 'ǧ' / 'ș' / 'ț' / 'ȳ' / 'ß'))> */
+		/* 128 AuthorLowerChar <- <([a-z] / MiscodedChar / Apostrophe / ('à' / 'á' / 'â' / 'ã' / 'ä' / 'å' / 'ă' / 'æ' / 'ç' / 'è' / 'é' / 'ê' / 'ë' / 'ế' / 'ì' / 'í' / 'î' / 'ï' / 'ð' / 'ñ' / 'ò' / 'ó' / 'ó' / 'ô' / 'õ' / 'ö' / 'ø' / 'ù' / 'ú' / 'û' / 'ü' / 'ý' / 'ÿ' / 'ā' / 'ă' / 'ą' / 'ć' / 'ĉ' / 'č' / 'ď' / 'đ' / 'ē' / 'ĕ' / 'ė' / 'ę' / 'ě' / 'ğ' / 'ī' / 'ĭ' / 'İ' / 'ı' / 'ĺ' / 'ľ' / 'ł' / 'ń' / 'ņ' / 'ň' / 'ŏ' / 'ő' / 'œ' / 'ŕ' / 'ř' / 'ś' / 'ş' / 'š' / 'ţ' / 'ť' / 'ũ' / 'ū' / 'ŭ' / 'ů' / 'ű' / 'ź' / 'ż' / 'ž' / 'ſ' / 'ǎ' / 'ǔ' / 'ǧ' / 'ș' / 'ț' / 'ȳ' / 'ŵ' / 'ŷ' / 'ß'))> */
 		func() bool {
-			position1033, tokenIndex1033 := position, tokenIndex
+			position1035, tokenIndex1035 := position, tokenIndex
 			{
-				position1034 := position
+				position1036 := position
 				{
-					position1035, tokenIndex1035 := position, tokenIndex
+					position1037, tokenIndex1037 := position, tokenIndex
 					if c := buffer[position]; c < rune('a') || c > rune('z') {
-						goto l1036
-					}
-					position++
-					goto l1035
-				l1036:
-					position, tokenIndex = position1035, tokenIndex1035
-					if !_rules[ruleMiscodedChar]() {
-						goto l1037
-					}
-					goto l1035
-				l1037:
-					position, tokenIndex = position1035, tokenIndex1035
-					if !_rules[ruleApostrophe]() {
 						goto l1038
 					}
-					goto l1035
+					position++
+					goto l1037
 				l1038:
-					position, tokenIndex = position1035, tokenIndex1035
+					position, tokenIndex = position1037, tokenIndex1037
+					if !_rules[ruleMiscodedChar]() {
+						goto l1039
+					}
+					goto l1037
+				l1039:
+					position, tokenIndex = position1037, tokenIndex1037
+					if !_rules[ruleApostrophe]() {
+						goto l1040
+					}
+					goto l1037
+				l1040:
+					position, tokenIndex = position1037, tokenIndex1037
 					{
-						position1039, tokenIndex1039 := position, tokenIndex
+						position1041, tokenIndex1041 := position, tokenIndex
 						if buffer[position] != rune('à') {
-							goto l1040
-						}
-						position++
-						goto l1039
-					l1040:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('á') {
-							goto l1041
-						}
-						position++
-						goto l1039
-					l1041:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('â') {
 							goto l1042
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1042:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ã') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('á') {
 							goto l1043
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1043:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ä') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('â') {
 							goto l1044
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1044:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('å') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ã') {
 							goto l1045
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1045:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ă') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ä') {
 							goto l1046
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1046:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('æ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('å') {
 							goto l1047
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1047:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ç') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ă') {
 							goto l1048
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1048:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('è') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('æ') {
 							goto l1049
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1049:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('é') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ç') {
 							goto l1050
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1050:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ê') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('è') {
 							goto l1051
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1051:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ë') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('é') {
 							goto l1052
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1052:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ế') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ê') {
 							goto l1053
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1053:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ì') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ë') {
 							goto l1054
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1054:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('í') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ế') {
 							goto l1055
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1055:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('î') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ì') {
 							goto l1056
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1056:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ï') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('í') {
 							goto l1057
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1057:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ð') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('î') {
 							goto l1058
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1058:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ñ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ï') {
 							goto l1059
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1059:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ò') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ð') {
 							goto l1060
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1060:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ó') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ñ') {
 							goto l1061
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1061:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ó') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ò') {
 							goto l1062
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1062:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ô') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ó') {
 							goto l1063
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1063:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('õ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ó') {
 							goto l1064
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1064:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ö') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ô') {
 							goto l1065
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1065:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ø') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('õ') {
 							goto l1066
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1066:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ù') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ö') {
 							goto l1067
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1067:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ú') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ø') {
 							goto l1068
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1068:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('û') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ù') {
 							goto l1069
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1069:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ü') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ú') {
 							goto l1070
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1070:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ý') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('û') {
 							goto l1071
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1071:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ÿ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ü') {
 							goto l1072
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1072:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ā') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ý') {
 							goto l1073
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1073:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ă') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ÿ') {
 							goto l1074
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1074:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ą') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ā') {
 							goto l1075
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1075:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ć') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ă') {
 							goto l1076
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1076:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ĉ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ą') {
 							goto l1077
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1077:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('č') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ć') {
 							goto l1078
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1078:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ď') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ĉ') {
 							goto l1079
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1079:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('đ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('č') {
 							goto l1080
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1080:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ē') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ď') {
 							goto l1081
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1081:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ĕ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('đ') {
 							goto l1082
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1082:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ė') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ē') {
 							goto l1083
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1083:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ę') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ĕ') {
 							goto l1084
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1084:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ě') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ė') {
 							goto l1085
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1085:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ğ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ę') {
 							goto l1086
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1086:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ī') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ě') {
 							goto l1087
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1087:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ĭ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ğ') {
 							goto l1088
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1088:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('İ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ī') {
 							goto l1089
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1089:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ı') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ĭ') {
 							goto l1090
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1090:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ĺ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('İ') {
 							goto l1091
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1091:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ľ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ı') {
 							goto l1092
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1092:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ł') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ĺ') {
 							goto l1093
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1093:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ń') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ľ') {
 							goto l1094
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1094:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ņ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ł') {
 							goto l1095
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1095:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ň') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ń') {
 							goto l1096
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1096:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ŏ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ņ') {
 							goto l1097
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1097:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ő') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ň') {
 							goto l1098
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1098:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('œ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ŏ') {
 							goto l1099
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1099:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ŕ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ő') {
 							goto l1100
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1100:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ř') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('œ') {
 							goto l1101
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1101:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ś') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ŕ') {
 							goto l1102
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1102:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ş') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ř') {
 							goto l1103
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1103:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('š') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ś') {
 							goto l1104
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1104:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ţ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ş') {
 							goto l1105
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1105:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ť') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('š') {
 							goto l1106
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1106:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ũ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ţ') {
 							goto l1107
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1107:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ū') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ť') {
 							goto l1108
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1108:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ŭ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ũ') {
 							goto l1109
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1109:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ů') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ū') {
 							goto l1110
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1110:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ű') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ŭ') {
 							goto l1111
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1111:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ź') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ů') {
 							goto l1112
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1112:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ż') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ű') {
 							goto l1113
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1113:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ž') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ź') {
 							goto l1114
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1114:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ſ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ż') {
 							goto l1115
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1115:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ǎ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ž') {
 							goto l1116
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1116:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ǔ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ſ') {
 							goto l1117
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1117:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ǧ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ǎ') {
 							goto l1118
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1118:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ș') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ǔ') {
 							goto l1119
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1119:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ț') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ǧ') {
 							goto l1120
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1120:
-						position, tokenIndex = position1039, tokenIndex1039
-						if buffer[position] != rune('ȳ') {
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ș') {
 							goto l1121
 						}
 						position++
-						goto l1039
+						goto l1041
 					l1121:
-						position, tokenIndex = position1039, tokenIndex1039
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ț') {
+							goto l1122
+						}
+						position++
+						goto l1041
+					l1122:
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ȳ') {
+							goto l1123
+						}
+						position++
+						goto l1041
+					l1123:
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ŵ') {
+							goto l1124
+						}
+						position++
+						goto l1041
+					l1124:
+						position, tokenIndex = position1041, tokenIndex1041
+						if buffer[position] != rune('ŷ') {
+							goto l1125
+						}
+						position++
+						goto l1041
+					l1125:
+						position, tokenIndex = position1041, tokenIndex1041
 						if buffer[position] != rune('ß') {
-							goto l1033
+							goto l1035
 						}
 						position++
 					}
-				l1039:
+				l1041:
 				}
-			l1035:
-				add(ruleAuthorLowerChar, position1034)
+			l1037:
+				add(ruleAuthorLowerChar, position1036)
 			}
 			return true
-		l1033:
-			position, tokenIndex = position1033, tokenIndex1033
+		l1035:
+			position, tokenIndex = position1035, tokenIndex1035
 			return false
 		},
 		/* 129 Year <- <(YearRange / YearApprox / YearWithParens / YearWithPage / YearWithDot / YearWithChar / YearNum)> */
 		func() bool {
-			position1122, tokenIndex1122 := position, tokenIndex
+			position1126, tokenIndex1126 := position, tokenIndex
 			{
-				position1123 := position
+				position1127 := position
 				{
-					position1124, tokenIndex1124 := position, tokenIndex
+					position1128, tokenIndex1128 := position, tokenIndex
 					if !_rules[ruleYearRange]() {
-						goto l1125
-					}
-					goto l1124
-				l1125:
-					position, tokenIndex = position1124, tokenIndex1124
-					if !_rules[ruleYearApprox]() {
-						goto l1126
-					}
-					goto l1124
-				l1126:
-					position, tokenIndex = position1124, tokenIndex1124
-					if !_rules[ruleYearWithParens]() {
-						goto l1127
-					}
-					goto l1124
-				l1127:
-					position, tokenIndex = position1124, tokenIndex1124
-					if !_rules[ruleYearWithPage]() {
-						goto l1128
-					}
-					goto l1124
-				l1128:
-					position, tokenIndex = position1124, tokenIndex1124
-					if !_rules[ruleYearWithDot]() {
 						goto l1129
 					}
-					goto l1124
+					goto l1128
 				l1129:
-					position, tokenIndex = position1124, tokenIndex1124
-					if !_rules[ruleYearWithChar]() {
+					position, tokenIndex = position1128, tokenIndex1128
+					if !_rules[ruleYearApprox]() {
 						goto l1130
 					}
-					goto l1124
+					goto l1128
 				l1130:
-					position, tokenIndex = position1124, tokenIndex1124
+					position, tokenIndex = position1128, tokenIndex1128
+					if !_rules[ruleYearWithParens]() {
+						goto l1131
+					}
+					goto l1128
+				l1131:
+					position, tokenIndex = position1128, tokenIndex1128
+					if !_rules[ruleYearWithPage]() {
+						goto l1132
+					}
+					goto l1128
+				l1132:
+					position, tokenIndex = position1128, tokenIndex1128
+					if !_rules[ruleYearWithDot]() {
+						goto l1133
+					}
+					goto l1128
+				l1133:
+					position, tokenIndex = position1128, tokenIndex1128
+					if !_rules[ruleYearWithChar]() {
+						goto l1134
+					}
+					goto l1128
+				l1134:
+					position, tokenIndex = position1128, tokenIndex1128
 					if !_rules[ruleYearNum]() {
-						goto l1122
+						goto l1126
 					}
 				}
-			l1124:
-				add(ruleYear, position1123)
+			l1128:
+				add(ruleYear, position1127)
 			}
 			return true
-		l1122:
-			position, tokenIndex = position1122, tokenIndex1122
+		l1126:
+			position, tokenIndex = position1126, tokenIndex1126
 			return false
 		},
 		/* 130 YearRange <- <(YearNum (Dash / Slash) (Nums+ ('a' / 'b' / 'c' / 'd' / 'e' / 'f' / 'g' / 'h' / 'i' / 'j' / 'k' / 'l' / 'm' / 'n' / 'o' / 'p' / 'q' / 'r' / 's' / 't' / 'u' / 'v' / 'w' / 'x' / 'y' / 'z' / '?')*))> */
 		func() bool {
-			position1131, tokenIndex1131 := position, tokenIndex
+			position1135, tokenIndex1135 := position, tokenIndex
 			{
-				position1132 := position
+				position1136 := position
 				if !_rules[ruleYearNum]() {
-					goto l1131
-				}
-				{
-					position1133, tokenIndex1133 := position, tokenIndex
-					if !_rules[ruleDash]() {
-						goto l1134
-					}
-					goto l1133
-				l1134:
-					position, tokenIndex = position1133, tokenIndex1133
-					if !_rules[ruleSlash]() {
-						goto l1131
-					}
-				}
-			l1133:
-				if !_rules[ruleNums]() {
-					goto l1131
-				}
-			l1135:
-				{
-					position1136, tokenIndex1136 := position, tokenIndex
-					if !_rules[ruleNums]() {
-						goto l1136
-					}
 					goto l1135
-				l1136:
-					position, tokenIndex = position1136, tokenIndex1136
+				}
+				{
+					position1137, tokenIndex1137 := position, tokenIndex
+					if !_rules[ruleDash]() {
+						goto l1138
+					}
+					goto l1137
+				l1138:
+					position, tokenIndex = position1137, tokenIndex1137
+					if !_rules[ruleSlash]() {
+						goto l1135
+					}
 				}
 			l1137:
+				if !_rules[ruleNums]() {
+					goto l1135
+				}
+			l1139:
 				{
-					position1138, tokenIndex1138 := position, tokenIndex
+					position1140, tokenIndex1140 := position, tokenIndex
+					if !_rules[ruleNums]() {
+						goto l1140
+					}
+					goto l1139
+				l1140:
+					position, tokenIndex = position1140, tokenIndex1140
+				}
+			l1141:
+				{
+					position1142, tokenIndex1142 := position, tokenIndex
 					{
-						position1139, tokenIndex1139 := position, tokenIndex
+						position1143, tokenIndex1143 := position, tokenIndex
 						if buffer[position] != rune('a') {
-							goto l1140
-						}
-						position++
-						goto l1139
-					l1140:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('b') {
-							goto l1141
-						}
-						position++
-						goto l1139
-					l1141:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('c') {
-							goto l1142
-						}
-						position++
-						goto l1139
-					l1142:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('d') {
-							goto l1143
-						}
-						position++
-						goto l1139
-					l1143:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('e') {
 							goto l1144
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1144:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('f') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('b') {
 							goto l1145
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1145:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('g') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('c') {
 							goto l1146
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1146:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('h') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('d') {
 							goto l1147
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1147:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('i') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('e') {
 							goto l1148
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1148:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('j') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('f') {
 							goto l1149
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1149:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('k') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('g') {
 							goto l1150
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1150:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('l') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('h') {
 							goto l1151
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1151:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('m') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('i') {
 							goto l1152
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1152:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('n') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('j') {
 							goto l1153
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1153:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('o') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('k') {
 							goto l1154
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1154:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('p') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('l') {
 							goto l1155
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1155:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('q') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('m') {
 							goto l1156
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1156:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('r') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('n') {
 							goto l1157
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1157:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('s') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('o') {
 							goto l1158
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1158:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('t') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('p') {
 							goto l1159
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1159:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('u') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('q') {
 							goto l1160
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1160:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('v') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('r') {
 							goto l1161
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1161:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('w') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('s') {
 							goto l1162
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1162:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('x') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('t') {
 							goto l1163
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1163:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('y') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('u') {
 							goto l1164
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1164:
-						position, tokenIndex = position1139, tokenIndex1139
-						if buffer[position] != rune('z') {
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('v') {
 							goto l1165
 						}
 						position++
-						goto l1139
+						goto l1143
 					l1165:
-						position, tokenIndex = position1139, tokenIndex1139
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('w') {
+							goto l1166
+						}
+						position++
+						goto l1143
+					l1166:
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('x') {
+							goto l1167
+						}
+						position++
+						goto l1143
+					l1167:
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('y') {
+							goto l1168
+						}
+						position++
+						goto l1143
+					l1168:
+						position, tokenIndex = position1143, tokenIndex1143
+						if buffer[position] != rune('z') {
+							goto l1169
+						}
+						position++
+						goto l1143
+					l1169:
+						position, tokenIndex = position1143, tokenIndex1143
 						if buffer[position] != rune('?') {
-							goto l1138
+							goto l1142
 						}
 						position++
 					}
-				l1139:
-					goto l1137
-				l1138:
-					position, tokenIndex = position1138, tokenIndex1138
+				l1143:
+					goto l1141
+				l1142:
+					position, tokenIndex = position1142, tokenIndex1142
 				}
-				add(ruleYearRange, position1132)
+				add(ruleYearRange, position1136)
 			}
 			return true
-		l1131:
-			position, tokenIndex = position1131, tokenIndex1131
+		l1135:
+			position, tokenIndex = position1135, tokenIndex1135
 			return false
 		},
 		/* 131 YearWithDot <- <(YearNum '.')> */
 		func() bool {
-			position1166, tokenIndex1166 := position, tokenIndex
+			position1170, tokenIndex1170 := position, tokenIndex
 			{
-				position1167 := position
+				position1171 := position
 				if !_rules[ruleYearNum]() {
-					goto l1166
+					goto l1170
 				}
 				if buffer[position] != rune('.') {
-					goto l1166
+					goto l1170
 				}
 				position++
-				add(ruleYearWithDot, position1167)
+				add(ruleYearWithDot, position1171)
 			}
 			return true
-		l1166:
-			position, tokenIndex = position1166, tokenIndex1166
+		l1170:
+			position, tokenIndex = position1170, tokenIndex1170
 			return false
 		},
 		/* 132 YearApprox <- <('[' _? YearNum _? ']')> */
 		func() bool {
-			position1168, tokenIndex1168 := position, tokenIndex
+			position1172, tokenIndex1172 := position, tokenIndex
 			{
-				position1169 := position
+				position1173 := position
 				if buffer[position] != rune('[') {
-					goto l1168
+					goto l1172
 				}
 				position++
 				{
-					position1170, tokenIndex1170 := position, tokenIndex
+					position1174, tokenIndex1174 := position, tokenIndex
 					if !_rules[rule_]() {
-						goto l1170
+						goto l1174
 					}
-					goto l1171
-				l1170:
-					position, tokenIndex = position1170, tokenIndex1170
+					goto l1175
+				l1174:
+					position, tokenIndex = position1174, tokenIndex1174
 				}
-			l1171:
+			l1175:
 				if !_rules[ruleYearNum]() {
-					goto l1168
+					goto l1172
 				}
 				{
-					position1172, tokenIndex1172 := position, tokenIndex
+					position1176, tokenIndex1176 := position, tokenIndex
 					if !_rules[rule_]() {
-						goto l1172
+						goto l1176
 					}
-					goto l1173
-				l1172:
-					position, tokenIndex = position1172, tokenIndex1172
+					goto l1177
+				l1176:
+					position, tokenIndex = position1176, tokenIndex1176
 				}
-			l1173:
+			l1177:
 				if buffer[position] != rune(']') {
-					goto l1168
+					goto l1172
 				}
 				position++
-				add(ruleYearApprox, position1169)
+				add(ruleYearApprox, position1173)
 			}
 			return true
-		l1168:
-			position, tokenIndex = position1168, tokenIndex1168
+		l1172:
+			position, tokenIndex = position1172, tokenIndex1172
 			return false
 		},
 		/* 133 YearWithPage <- <((YearWithChar / YearNum) _? ':' _? Nums+)> */
 		func() bool {
-			position1174, tokenIndex1174 := position, tokenIndex
+			position1178, tokenIndex1178 := position, tokenIndex
 			{
-				position1175 := position
-				{
-					position1176, tokenIndex1176 := position, tokenIndex
-					if !_rules[ruleYearWithChar]() {
-						goto l1177
-					}
-					goto l1176
-				l1177:
-					position, tokenIndex = position1176, tokenIndex1176
-					if !_rules[ruleYearNum]() {
-						goto l1174
-					}
-				}
-			l1176:
-				{
-					position1178, tokenIndex1178 := position, tokenIndex
-					if !_rules[rule_]() {
-						goto l1178
-					}
-					goto l1179
-				l1178:
-					position, tokenIndex = position1178, tokenIndex1178
-				}
-			l1179:
-				if buffer[position] != rune(':') {
-					goto l1174
-				}
-				position++
+				position1179 := position
 				{
 					position1180, tokenIndex1180 := position, tokenIndex
-					if !_rules[rule_]() {
-						goto l1180
+					if !_rules[ruleYearWithChar]() {
+						goto l1181
 					}
-					goto l1181
-				l1180:
+					goto l1180
+				l1181:
 					position, tokenIndex = position1180, tokenIndex1180
-				}
-			l1181:
-				if !_rules[ruleNums]() {
-					goto l1174
-				}
-			l1182:
-				{
-					position1183, tokenIndex1183 := position, tokenIndex
-					if !_rules[ruleNums]() {
-						goto l1183
+					if !_rules[ruleYearNum]() {
+						goto l1178
 					}
-					goto l1182
-				l1183:
-					position, tokenIndex = position1183, tokenIndex1183
 				}
-				add(ruleYearWithPage, position1175)
-			}
-			return true
-		l1174:
-			position, tokenIndex = position1174, tokenIndex1174
-			return false
-		},
-		/* 134 YearWithParens <- <('(' (YearWithChar / YearNum) ')')> */
-		func() bool {
-			position1184, tokenIndex1184 := position, tokenIndex
-			{
-				position1185 := position
-				if buffer[position] != rune('(') {
-					goto l1184
+			l1180:
+				{
+					position1182, tokenIndex1182 := position, tokenIndex
+					if !_rules[rule_]() {
+						goto l1182
+					}
+					goto l1183
+				l1182:
+					position, tokenIndex = position1182, tokenIndex1182
+				}
+			l1183:
+				if buffer[position] != rune(':') {
+					goto l1178
 				}
 				position++
 				{
-					position1186, tokenIndex1186 := position, tokenIndex
-					if !_rules[ruleYearWithChar]() {
+					position1184, tokenIndex1184 := position, tokenIndex
+					if !_rules[rule_]() {
+						goto l1184
+					}
+					goto l1185
+				l1184:
+					position, tokenIndex = position1184, tokenIndex1184
+				}
+			l1185:
+				if !_rules[ruleNums]() {
+					goto l1178
+				}
+			l1186:
+				{
+					position1187, tokenIndex1187 := position, tokenIndex
+					if !_rules[ruleNums]() {
 						goto l1187
 					}
 					goto l1186
 				l1187:
-					position, tokenIndex = position1186, tokenIndex1186
-					if !_rules[ruleYearNum]() {
-						goto l1184
-					}
+					position, tokenIndex = position1187, tokenIndex1187
 				}
-			l1186:
-				if buffer[position] != rune(')') {
-					goto l1184
-				}
-				position++
-				add(ruleYearWithParens, position1185)
+				add(ruleYearWithPage, position1179)
 			}
 			return true
-		l1184:
-			position, tokenIndex = position1184, tokenIndex1184
+		l1178:
+			position, tokenIndex = position1178, tokenIndex1178
 			return false
 		},
-		/* 135 YearWithChar <- <(YearNum LowerASCII)> */
+		/* 134 YearWithParens <- <('(' (YearWithChar / YearNum) ')')> */
 		func() bool {
 			position1188, tokenIndex1188 := position, tokenIndex
 			{
 				position1189 := position
-				if !_rules[ruleYearNum]() {
+				if buffer[position] != rune('(') {
 					goto l1188
 				}
-				if !_rules[ruleLowerASCII]() {
+				position++
+				{
+					position1190, tokenIndex1190 := position, tokenIndex
+					if !_rules[ruleYearWithChar]() {
+						goto l1191
+					}
+					goto l1190
+				l1191:
+					position, tokenIndex = position1190, tokenIndex1190
+					if !_rules[ruleYearNum]() {
+						goto l1188
+					}
+				}
+			l1190:
+				if buffer[position] != rune(')') {
 					goto l1188
 				}
-				add(ruleYearWithChar, position1189)
+				position++
+				add(ruleYearWithParens, position1189)
 			}
 			return true
 		l1188:
 			position, tokenIndex = position1188, tokenIndex1188
 			return false
 		},
+		/* 135 YearWithChar <- <(YearNum LowerASCII)> */
+		func() bool {
+			position1192, tokenIndex1192 := position, tokenIndex
+			{
+				position1193 := position
+				if !_rules[ruleYearNum]() {
+					goto l1192
+				}
+				if !_rules[ruleLowerASCII]() {
+					goto l1192
+				}
+				add(ruleYearWithChar, position1193)
+			}
+			return true
+		l1192:
+			position, tokenIndex = position1192, tokenIndex1192
+			return false
+		},
 		/* 136 YearNum <- <(('1' / '2') ('0' / '7' / '8' / '9') Nums (Nums / '?') '?'*)> */
 		func() bool {
-			position1190, tokenIndex1190 := position, tokenIndex
+			position1194, tokenIndex1194 := position, tokenIndex
 			{
-				position1191 := position
+				position1195 := position
 				{
-					position1192, tokenIndex1192 := position, tokenIndex
+					position1196, tokenIndex1196 := position, tokenIndex
 					if buffer[position] != rune('1') {
-						goto l1193
-					}
-					position++
-					goto l1192
-				l1193:
-					position, tokenIndex = position1192, tokenIndex1192
-					if buffer[position] != rune('2') {
-						goto l1190
-					}
-					position++
-				}
-			l1192:
-				{
-					position1194, tokenIndex1194 := position, tokenIndex
-					if buffer[position] != rune('0') {
-						goto l1195
-					}
-					position++
-					goto l1194
-				l1195:
-					position, tokenIndex = position1194, tokenIndex1194
-					if buffer[position] != rune('7') {
-						goto l1196
-					}
-					position++
-					goto l1194
-				l1196:
-					position, tokenIndex = position1194, tokenIndex1194
-					if buffer[position] != rune('8') {
 						goto l1197
 					}
 					position++
-					goto l1194
+					goto l1196
 				l1197:
-					position, tokenIndex = position1194, tokenIndex1194
-					if buffer[position] != rune('9') {
-						goto l1190
+					position, tokenIndex = position1196, tokenIndex1196
+					if buffer[position] != rune('2') {
+						goto l1194
 					}
 					position++
 				}
-			l1194:
-				if !_rules[ruleNums]() {
-					goto l1190
-				}
+			l1196:
 				{
 					position1198, tokenIndex1198 := position, tokenIndex
-					if !_rules[ruleNums]() {
+					if buffer[position] != rune('0') {
 						goto l1199
 					}
+					position++
 					goto l1198
 				l1199:
 					position, tokenIndex = position1198, tokenIndex1198
-					if buffer[position] != rune('?') {
-						goto l1190
+					if buffer[position] != rune('7') {
+						goto l1200
+					}
+					position++
+					goto l1198
+				l1200:
+					position, tokenIndex = position1198, tokenIndex1198
+					if buffer[position] != rune('8') {
+						goto l1201
+					}
+					position++
+					goto l1198
+				l1201:
+					position, tokenIndex = position1198, tokenIndex1198
+					if buffer[position] != rune('9') {
+						goto l1194
 					}
 					position++
 				}
 			l1198:
-			l1200:
+				if !_rules[ruleNums]() {
+					goto l1194
+				}
 				{
-					position1201, tokenIndex1201 := position, tokenIndex
+					position1202, tokenIndex1202 := position, tokenIndex
+					if !_rules[ruleNums]() {
+						goto l1203
+					}
+					goto l1202
+				l1203:
+					position, tokenIndex = position1202, tokenIndex1202
 					if buffer[position] != rune('?') {
-						goto l1201
+						goto l1194
 					}
 					position++
-					goto l1200
-				l1201:
-					position, tokenIndex = position1201, tokenIndex1201
 				}
-				add(ruleYearNum, position1191)
-			}
-			return true
-		l1190:
-			position, tokenIndex = position1190, tokenIndex1190
-			return false
-		},
-		/* 137 NameUpperChar <- <([A-Z] / UpperCharExtended)> */
-		func() bool {
-			position1202, tokenIndex1202 := position, tokenIndex
-			{
-				position1203 := position
+			l1202:
+			l1204:
 				{
-					position1204, tokenIndex1204 := position, tokenIndex
-					if c := buffer[position]; c < rune('A') || c > rune('Z') {
+					position1205, tokenIndex1205 := position, tokenIndex
+					if buffer[position] != rune('?') {
 						goto l1205
 					}
 					position++
 					goto l1204
 				l1205:
-					position, tokenIndex = position1204, tokenIndex1204
-					if !_rules[ruleUpperCharExtended]() {
-						goto l1202
-					}
+					position, tokenIndex = position1205, tokenIndex1205
 				}
-			l1204:
-				add(ruleNameUpperChar, position1203)
+				add(ruleYearNum, position1195)
 			}
 			return true
-		l1202:
-			position, tokenIndex = position1202, tokenIndex1202
+		l1194:
+			position, tokenIndex = position1194, tokenIndex1194
 			return false
 		},
-		/* 138 UpperCharExtended <- <('Æ' / 'Œ' / 'Ö')> */
+		/* 137 NameUpperChar <- <([A-Z] / UpperCharExtended)> */
 		func() bool {
 			position1206, tokenIndex1206 := position, tokenIndex
 			{
 				position1207 := position
 				{
 					position1208, tokenIndex1208 := position, tokenIndex
-					if buffer[position] != rune('Æ') {
+					if c := buffer[position]; c < rune('A') || c > rune('Z') {
 						goto l1209
 					}
 					position++
 					goto l1208
 				l1209:
 					position, tokenIndex = position1208, tokenIndex1208
-					if buffer[position] != rune('Œ') {
-						goto l1210
-					}
-					position++
-					goto l1208
-				l1210:
-					position, tokenIndex = position1208, tokenIndex1208
-					if buffer[position] != rune('Ö') {
+					if !_rules[ruleUpperCharExtended]() {
 						goto l1206
 					}
-					position++
 				}
 			l1208:
-				add(ruleUpperCharExtended, position1207)
+				add(ruleNameUpperChar, position1207)
 			}
 			return true
 		l1206:
 			position, tokenIndex = position1206, tokenIndex1206
 			return false
 		},
-		/* 139 UpperChar <- <UpperASCII> */
+		/* 138 UpperCharExtended <- <('Æ' / 'Œ' / 'Ö')> */
 		func() bool {
-			position1211, tokenIndex1211 := position, tokenIndex
+			position1210, tokenIndex1210 := position, tokenIndex
 			{
-				position1212 := position
-				if !_rules[ruleUpperASCII]() {
-					goto l1211
+				position1211 := position
+				{
+					position1212, tokenIndex1212 := position, tokenIndex
+					if buffer[position] != rune('Æ') {
+						goto l1213
+					}
+					position++
+					goto l1212
+				l1213:
+					position, tokenIndex = position1212, tokenIndex1212
+					if buffer[position] != rune('Œ') {
+						goto l1214
+					}
+					position++
+					goto l1212
+				l1214:
+					position, tokenIndex = position1212, tokenIndex1212
+					if buffer[position] != rune('Ö') {
+						goto l1210
+					}
+					position++
 				}
-				add(ruleUpperChar, position1212)
+			l1212:
+				add(ruleUpperCharExtended, position1211)
 			}
 			return true
-		l1211:
-			position, tokenIndex = position1211, tokenIndex1211
+		l1210:
+			position, tokenIndex = position1210, tokenIndex1210
+			return false
+		},
+		/* 139 UpperChar <- <UpperASCII> */
+		func() bool {
+			position1215, tokenIndex1215 := position, tokenIndex
+			{
+				position1216 := position
+				if !_rules[ruleUpperASCII]() {
+					goto l1215
+				}
+				add(ruleUpperChar, position1216)
+			}
+			return true
+		l1215:
+			position, tokenIndex = position1215, tokenIndex1215
 			return false
 		},
 		/* 140 NameLowerChar <- <([a-z] / LowerCharExtended / MiscodedChar)> */
 		func() bool {
-			position1213, tokenIndex1213 := position, tokenIndex
+			position1217, tokenIndex1217 := position, tokenIndex
 			{
-				position1214 := position
+				position1218 := position
 				{
-					position1215, tokenIndex1215 := position, tokenIndex
+					position1219, tokenIndex1219 := position, tokenIndex
 					if c := buffer[position]; c < rune('a') || c > rune('z') {
-						goto l1216
+						goto l1220
 					}
 					position++
-					goto l1215
-				l1216:
-					position, tokenIndex = position1215, tokenIndex1215
+					goto l1219
+				l1220:
+					position, tokenIndex = position1219, tokenIndex1219
 					if !_rules[ruleLowerCharExtended]() {
+						goto l1221
+					}
+					goto l1219
+				l1221:
+					position, tokenIndex = position1219, tokenIndex1219
+					if !_rules[ruleMiscodedChar]() {
 						goto l1217
 					}
-					goto l1215
-				l1217:
-					position, tokenIndex = position1215, tokenIndex1215
-					if !_rules[ruleMiscodedChar]() {
-						goto l1213
-					}
 				}
-			l1215:
-				add(ruleNameLowerChar, position1214)
+			l1219:
+				add(ruleNameLowerChar, position1218)
 			}
 			return true
-		l1213:
-			position, tokenIndex = position1213, tokenIndex1213
+		l1217:
+			position, tokenIndex = position1217, tokenIndex1217
 			return false
 		},
 		/* 141 MiscodedChar <- <'�'> */
 		func() bool {
-			position1218, tokenIndex1218 := position, tokenIndex
+			position1222, tokenIndex1222 := position, tokenIndex
 			{
-				position1219 := position
+				position1223 := position
 				if buffer[position] != rune('�') {
-					goto l1218
+					goto l1222
 				}
 				position++
-				add(ruleMiscodedChar, position1219)
+				add(ruleMiscodedChar, position1223)
 			}
 			return true
-		l1218:
-			position, tokenIndex = position1218, tokenIndex1218
+		l1222:
+			position, tokenIndex = position1222, tokenIndex1222
 			return false
 		},
 		/* 142 LowerCharExtended <- <('æ' / 'œ' / 'à' / 'â' / 'å' / 'ã' / 'ä' / 'á' / 'ç' / 'č' / 'é' / 'è' / 'ë' / 'í' / 'ì' / 'ï' / 'ň' / 'ñ' / 'ñ' / 'ó' / 'ò' / 'ô' / 'ø' / 'õ' / 'ö' / 'ú' / 'û' / 'ù' / 'ü' / 'ŕ' / 'ř' / 'ŗ' / 'ſ' / 'š' / 'š' / 'ş' / 'ß' / 'ž')> */
 		func() bool {
-			position1220, tokenIndex1220 := position, tokenIndex
+			position1224, tokenIndex1224 := position, tokenIndex
 			{
-				position1221 := position
+				position1225 := position
 				{
-					position1222, tokenIndex1222 := position, tokenIndex
+					position1226, tokenIndex1226 := position, tokenIndex
 					if buffer[position] != rune('æ') {
-						goto l1223
-					}
-					position++
-					goto l1222
-				l1223:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('œ') {
-						goto l1224
-					}
-					position++
-					goto l1222
-				l1224:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('à') {
-						goto l1225
-					}
-					position++
-					goto l1222
-				l1225:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('â') {
-						goto l1226
-					}
-					position++
-					goto l1222
-				l1226:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('å') {
 						goto l1227
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1227:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ã') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('œ') {
 						goto l1228
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1228:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ä') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('à') {
 						goto l1229
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1229:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('á') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('â') {
 						goto l1230
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1230:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ç') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('å') {
 						goto l1231
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1231:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('č') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ã') {
 						goto l1232
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1232:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('é') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ä') {
 						goto l1233
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1233:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('è') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('á') {
 						goto l1234
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1234:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ë') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ç') {
 						goto l1235
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1235:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('í') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('č') {
 						goto l1236
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1236:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ì') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('é') {
 						goto l1237
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1237:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ï') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('è') {
 						goto l1238
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1238:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ň') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ë') {
 						goto l1239
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1239:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ñ') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('í') {
 						goto l1240
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1240:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ñ') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ì') {
 						goto l1241
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1241:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ó') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ï') {
 						goto l1242
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1242:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ò') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ň') {
 						goto l1243
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1243:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ô') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ñ') {
 						goto l1244
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1244:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ø') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ñ') {
 						goto l1245
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1245:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('õ') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ó') {
 						goto l1246
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1246:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ö') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ò') {
 						goto l1247
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1247:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ú') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ô') {
 						goto l1248
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1248:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('û') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ø') {
 						goto l1249
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1249:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ù') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('õ') {
 						goto l1250
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1250:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ü') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ö') {
 						goto l1251
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1251:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ŕ') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ú') {
 						goto l1252
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1252:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ř') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('û') {
 						goto l1253
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1253:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ŗ') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ù') {
 						goto l1254
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1254:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ſ') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ü') {
 						goto l1255
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1255:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('š') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ŕ') {
 						goto l1256
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1256:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('š') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ř') {
 						goto l1257
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1257:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ş') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ŗ') {
 						goto l1258
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1258:
-					position, tokenIndex = position1222, tokenIndex1222
-					if buffer[position] != rune('ß') {
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ſ') {
 						goto l1259
 					}
 					position++
-					goto l1222
+					goto l1226
 				l1259:
-					position, tokenIndex = position1222, tokenIndex1222
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('š') {
+						goto l1260
+					}
+					position++
+					goto l1226
+				l1260:
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('š') {
+						goto l1261
+					}
+					position++
+					goto l1226
+				l1261:
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ş') {
+						goto l1262
+					}
+					position++
+					goto l1226
+				l1262:
+					position, tokenIndex = position1226, tokenIndex1226
+					if buffer[position] != rune('ß') {
+						goto l1263
+					}
+					position++
+					goto l1226
+				l1263:
+					position, tokenIndex = position1226, tokenIndex1226
 					if buffer[position] != rune('ž') {
-						goto l1220
+						goto l1224
 					}
 					position++
 				}
-			l1222:
-				add(ruleLowerCharExtended, position1221)
+			l1226:
+				add(ruleLowerCharExtended, position1225)
 			}
 			return true
-		l1220:
-			position, tokenIndex = position1220, tokenIndex1220
+		l1224:
+			position, tokenIndex = position1224, tokenIndex1224
 			return false
 		},
 		/* 143 LowerChar <- <LowerASCII> */
 		func() bool {
-			position1260, tokenIndex1260 := position, tokenIndex
+			position1264, tokenIndex1264 := position, tokenIndex
 			{
-				position1261 := position
+				position1265 := position
 				if !_rules[ruleLowerASCII]() {
-					goto l1260
+					goto l1264
 				}
-				add(ruleLowerChar, position1261)
+				add(ruleLowerChar, position1265)
 			}
 			return true
-		l1260:
-			position, tokenIndex = position1260, tokenIndex1260
+		l1264:
+			position, tokenIndex = position1264, tokenIndex1264
 			return false
 		},
 		/* 144 SpaceCharEOI <- <(_ / !.)> */
 		func() bool {
-			position1262, tokenIndex1262 := position, tokenIndex
+			position1266, tokenIndex1266 := position, tokenIndex
 			{
-				position1263 := position
+				position1267 := position
 				{
-					position1264, tokenIndex1264 := position, tokenIndex
+					position1268, tokenIndex1268 := position, tokenIndex
 					if !_rules[rule_]() {
-						goto l1265
+						goto l1269
 					}
-					goto l1264
-				l1265:
-					position, tokenIndex = position1264, tokenIndex1264
+					goto l1268
+				l1269:
+					position, tokenIndex = position1268, tokenIndex1268
 					{
-						position1266, tokenIndex1266 := position, tokenIndex
+						position1270, tokenIndex1270 := position, tokenIndex
 						if !matchDot() {
-							goto l1266
+							goto l1270
 						}
-						goto l1262
-					l1266:
-						position, tokenIndex = position1266, tokenIndex1266
+						goto l1266
+					l1270:
+						position, tokenIndex = position1270, tokenIndex1270
 					}
 				}
-			l1264:
-				add(ruleSpaceCharEOI, position1263)
+			l1268:
+				add(ruleSpaceCharEOI, position1267)
 			}
 			return true
-		l1262:
-			position, tokenIndex = position1262, tokenIndex1262
+		l1266:
+			position, tokenIndex = position1266, tokenIndex1266
 			return false
 		},
 		/* 145 Nums <- <[0-9]> */
 		func() bool {
-			position1267, tokenIndex1267 := position, tokenIndex
-			{
-				position1268 := position
-				if c := buffer[position]; c < rune('0') || c > rune('9') {
-					goto l1267
-				}
-				position++
-				add(ruleNums, position1268)
-			}
-			return true
-		l1267:
-			position, tokenIndex = position1267, tokenIndex1267
-			return false
-		},
-		/* 146 LowerGreek <- <[α-ω]> */
-		func() bool {
-			position1269, tokenIndex1269 := position, tokenIndex
-			{
-				position1270 := position
-				if c := buffer[position]; c < rune('α') || c > rune('ω') {
-					goto l1269
-				}
-				position++
-				add(ruleLowerGreek, position1270)
-			}
-			return true
-		l1269:
-			position, tokenIndex = position1269, tokenIndex1269
-			return false
-		},
-		/* 147 LowerASCII <- <[a-z]> */
-		func() bool {
 			position1271, tokenIndex1271 := position, tokenIndex
 			{
 				position1272 := position
-				if c := buffer[position]; c < rune('a') || c > rune('z') {
+				if c := buffer[position]; c < rune('0') || c > rune('9') {
 					goto l1271
 				}
 				position++
-				add(ruleLowerASCII, position1272)
+				add(ruleNums, position1272)
 			}
 			return true
 		l1271:
 			position, tokenIndex = position1271, tokenIndex1271
 			return false
 		},
-		/* 148 UpperASCII <- <[A-Z]> */
+		/* 146 LowerGreek <- <[α-ω]> */
 		func() bool {
 			position1273, tokenIndex1273 := position, tokenIndex
 			{
 				position1274 := position
-				if c := buffer[position]; c < rune('A') || c > rune('Z') {
+				if c := buffer[position]; c < rune('α') || c > rune('ω') {
 					goto l1273
 				}
 				position++
-				add(ruleUpperASCII, position1274)
+				add(ruleLowerGreek, position1274)
 			}
 			return true
 		l1273:
 			position, tokenIndex = position1273, tokenIndex1273
 			return false
 		},
-		/* 149 Apostrophe <- <(ApostrOther / ApostrASCII)> */
+		/* 147 LowerASCII <- <[a-z]> */
 		func() bool {
 			position1275, tokenIndex1275 := position, tokenIndex
 			{
 				position1276 := position
-				{
-					position1277, tokenIndex1277 := position, tokenIndex
-					if !_rules[ruleApostrOther]() {
-						goto l1278
-					}
-					goto l1277
-				l1278:
-					position, tokenIndex = position1277, tokenIndex1277
-					if !_rules[ruleApostrASCII]() {
-						goto l1275
-					}
+				if c := buffer[position]; c < rune('a') || c > rune('z') {
+					goto l1275
 				}
-			l1277:
-				add(ruleApostrophe, position1276)
+				position++
+				add(ruleLowerASCII, position1276)
 			}
 			return true
 		l1275:
 			position, tokenIndex = position1275, tokenIndex1275
 			return false
 		},
-		/* 150 ApostrASCII <- <'\''> */
+		/* 148 UpperASCII <- <[A-Z]> */
+		func() bool {
+			position1277, tokenIndex1277 := position, tokenIndex
+			{
+				position1278 := position
+				if c := buffer[position]; c < rune('A') || c > rune('Z') {
+					goto l1277
+				}
+				position++
+				add(ruleUpperASCII, position1278)
+			}
+			return true
+		l1277:
+			position, tokenIndex = position1277, tokenIndex1277
+			return false
+		},
+		/* 149 Apostrophe <- <(ApostrOther / ApostrASCII)> */
 		func() bool {
 			position1279, tokenIndex1279 := position, tokenIndex
 			{
 				position1280 := position
-				if buffer[position] != rune('\'') {
-					goto l1279
+				{
+					position1281, tokenIndex1281 := position, tokenIndex
+					if !_rules[ruleApostrOther]() {
+						goto l1282
+					}
+					goto l1281
+				l1282:
+					position, tokenIndex = position1281, tokenIndex1281
+					if !_rules[ruleApostrASCII]() {
+						goto l1279
+					}
 				}
-				position++
-				add(ruleApostrASCII, position1280)
+			l1281:
+				add(ruleApostrophe, position1280)
 			}
 			return true
 		l1279:
 			position, tokenIndex = position1279, tokenIndex1279
 			return false
 		},
+		/* 150 ApostrASCII <- <'\''> */
+		func() bool {
+			position1283, tokenIndex1283 := position, tokenIndex
+			{
+				position1284 := position
+				if buffer[position] != rune('\'') {
+					goto l1283
+				}
+				position++
+				add(ruleApostrASCII, position1284)
+			}
+			return true
+		l1283:
+			position, tokenIndex = position1283, tokenIndex1283
+			return false
+		},
 		/* 151 ApostrOther <- <('‘' / '’' / '`' / '´')> */
 		func() bool {
-			position1281, tokenIndex1281 := position, tokenIndex
+			position1285, tokenIndex1285 := position, tokenIndex
 			{
-				position1282 := position
+				position1286 := position
 				{
-					position1283, tokenIndex1283 := position, tokenIndex
+					position1287, tokenIndex1287 := position, tokenIndex
 					if buffer[position] != rune('‘') {
-						goto l1284
+						goto l1288
 					}
 					position++
-					goto l1283
-				l1284:
-					position, tokenIndex = position1283, tokenIndex1283
+					goto l1287
+				l1288:
+					position, tokenIndex = position1287, tokenIndex1287
 					if buffer[position] != rune('’') {
+						goto l1289
+					}
+					position++
+					goto l1287
+				l1289:
+					position, tokenIndex = position1287, tokenIndex1287
+					if buffer[position] != rune('`') {
+						goto l1290
+					}
+					position++
+					goto l1287
+				l1290:
+					position, tokenIndex = position1287, tokenIndex1287
+					if buffer[position] != rune('´') {
 						goto l1285
 					}
 					position++
-					goto l1283
-				l1285:
-					position, tokenIndex = position1283, tokenIndex1283
-					if buffer[position] != rune('`') {
-						goto l1286
-					}
-					position++
-					goto l1283
-				l1286:
-					position, tokenIndex = position1283, tokenIndex1283
-					if buffer[position] != rune('´') {
-						goto l1281
-					}
-					position++
 				}
-			l1283:
-				add(ruleApostrOther, position1282)
+			l1287:
+				add(ruleApostrOther, position1286)
 			}
 			return true
-		l1281:
-			position, tokenIndex = position1281, tokenIndex1281
+		l1285:
+			position, tokenIndex = position1285, tokenIndex1285
 			return false
 		},
 		/* 152 Dash <- <('-' / DashOther)> */
 		func() bool {
-			position1287, tokenIndex1287 := position, tokenIndex
-			{
-				position1288 := position
-				{
-					position1289, tokenIndex1289 := position, tokenIndex
-					if buffer[position] != rune('-') {
-						goto l1290
-					}
-					position++
-					goto l1289
-				l1290:
-					position, tokenIndex = position1289, tokenIndex1289
-					if !_rules[ruleDashOther]() {
-						goto l1287
-					}
-				}
-			l1289:
-				add(ruleDash, position1288)
-			}
-			return true
-		l1287:
-			position, tokenIndex = position1287, tokenIndex1287
-			return false
-		},
-		/* 153 DashOther <- <'‑'> */
-		func() bool {
 			position1291, tokenIndex1291 := position, tokenIndex
 			{
 				position1292 := position
-				if buffer[position] != rune('‑') {
-					goto l1291
+				{
+					position1293, tokenIndex1293 := position, tokenIndex
+					if buffer[position] != rune('-') {
+						goto l1294
+					}
+					position++
+					goto l1293
+				l1294:
+					position, tokenIndex = position1293, tokenIndex1293
+					if !_rules[ruleDashOther]() {
+						goto l1291
+					}
 				}
-				position++
-				add(ruleDashOther, position1292)
+			l1293:
+				add(ruleDash, position1292)
 			}
 			return true
 		l1291:
 			position, tokenIndex = position1291, tokenIndex1291
 			return false
 		},
-		/* 154 Slash <- <'/'> */
-		func() bool {
-			position1293, tokenIndex1293 := position, tokenIndex
-			{
-				position1294 := position
-				if buffer[position] != rune('/') {
-					goto l1293
-				}
-				position++
-				add(ruleSlash, position1294)
-			}
-			return true
-		l1293:
-			position, tokenIndex = position1293, tokenIndex1293
-			return false
-		},
-		/* 155 _ <- <SingleSpace+> */
+		/* 153 DashOther <- <'‑'> */
 		func() bool {
 			position1295, tokenIndex1295 := position, tokenIndex
 			{
 				position1296 := position
-				if !_rules[ruleSingleSpace]() {
+				if buffer[position] != rune('‑') {
 					goto l1295
 				}
-			l1297:
-				{
-					position1298, tokenIndex1298 := position, tokenIndex
-					if !_rules[ruleSingleSpace]() {
-						goto l1298
-					}
-					goto l1297
-				l1298:
-					position, tokenIndex = position1298, tokenIndex1298
-				}
-				add(rule_, position1296)
+				position++
+				add(ruleDashOther, position1296)
 			}
 			return true
 		l1295:
 			position, tokenIndex = position1295, tokenIndex1295
 			return false
 		},
-		/* 156 SingleSpace <- <(' ' / OtherSpace)> */
+		/* 154 Slash <- <'/'> */
+		func() bool {
+			position1297, tokenIndex1297 := position, tokenIndex
+			{
+				position1298 := position
+				if buffer[position] != rune('/') {
+					goto l1297
+				}
+				position++
+				add(ruleSlash, position1298)
+			}
+			return true
+		l1297:
+			position, tokenIndex = position1297, tokenIndex1297
+			return false
+		},
+		/* 155 _ <- <SingleSpace+> */
 		func() bool {
 			position1299, tokenIndex1299 := position, tokenIndex
 			{
 				position1300 := position
-				{
-					position1301, tokenIndex1301 := position, tokenIndex
-					if buffer[position] != rune(' ') {
-						goto l1302
-					}
-					position++
-					goto l1301
-				l1302:
-					position, tokenIndex = position1301, tokenIndex1301
-					if !_rules[ruleOtherSpace]() {
-						goto l1299
-					}
+				if !_rules[ruleSingleSpace]() {
+					goto l1299
 				}
 			l1301:
-				add(ruleSingleSpace, position1300)
+				{
+					position1302, tokenIndex1302 := position, tokenIndex
+					if !_rules[ruleSingleSpace]() {
+						goto l1302
+					}
+					goto l1301
+				l1302:
+					position, tokenIndex = position1302, tokenIndex1302
+				}
+				add(rule_, position1300)
 			}
 			return true
 		l1299:
 			position, tokenIndex = position1299, tokenIndex1299
 			return false
 		},
-		/* 157 OtherSpace <- <('\u3000' / '\u00a0' / '\t' / '\r' / '\n' / '\f' / '\v')> */
+		/* 156 SingleSpace <- <(' ' / OtherSpace)> */
 		func() bool {
 			position1303, tokenIndex1303 := position, tokenIndex
 			{
 				position1304 := position
 				{
 					position1305, tokenIndex1305 := position, tokenIndex
-					if buffer[position] != rune('\u3000') {
+					if buffer[position] != rune(' ') {
 						goto l1306
 					}
 					position++
 					goto l1305
 				l1306:
 					position, tokenIndex = position1305, tokenIndex1305
-					if buffer[position] != rune('\u00a0') {
-						goto l1307
-					}
-					position++
-					goto l1305
-				l1307:
-					position, tokenIndex = position1305, tokenIndex1305
-					if buffer[position] != rune('\t') {
-						goto l1308
-					}
-					position++
-					goto l1305
-				l1308:
-					position, tokenIndex = position1305, tokenIndex1305
-					if buffer[position] != rune('\r') {
-						goto l1309
-					}
-					position++
-					goto l1305
-				l1309:
-					position, tokenIndex = position1305, tokenIndex1305
-					if buffer[position] != rune('\n') {
-						goto l1310
-					}
-					position++
-					goto l1305
-				l1310:
-					position, tokenIndex = position1305, tokenIndex1305
-					if buffer[position] != rune('\f') {
-						goto l1311
-					}
-					position++
-					goto l1305
-				l1311:
-					position, tokenIndex = position1305, tokenIndex1305
-					if buffer[position] != rune('\v') {
+					if !_rules[ruleOtherSpace]() {
 						goto l1303
 					}
-					position++
 				}
 			l1305:
-				add(ruleOtherSpace, position1304)
+				add(ruleSingleSpace, position1304)
 			}
 			return true
 		l1303:
 			position, tokenIndex = position1303, tokenIndex1303
 			return false
 		},
-		/* 158 END <- <!.> */
+		/* 157 OtherSpace <- <('\u3000' / '\u00a0' / '\t' / '\r' / '\n' / '\f' / '\v')> */
 		func() bool {
-			position1312, tokenIndex1312 := position, tokenIndex
+			position1307, tokenIndex1307 := position, tokenIndex
 			{
-				position1313 := position
+				position1308 := position
 				{
-					position1314, tokenIndex1314 := position, tokenIndex
-					if !matchDot() {
+					position1309, tokenIndex1309 := position, tokenIndex
+					if buffer[position] != rune('\u3000') {
+						goto l1310
+					}
+					position++
+					goto l1309
+				l1310:
+					position, tokenIndex = position1309, tokenIndex1309
+					if buffer[position] != rune('\u00a0') {
+						goto l1311
+					}
+					position++
+					goto l1309
+				l1311:
+					position, tokenIndex = position1309, tokenIndex1309
+					if buffer[position] != rune('\t') {
+						goto l1312
+					}
+					position++
+					goto l1309
+				l1312:
+					position, tokenIndex = position1309, tokenIndex1309
+					if buffer[position] != rune('\r') {
+						goto l1313
+					}
+					position++
+					goto l1309
+				l1313:
+					position, tokenIndex = position1309, tokenIndex1309
+					if buffer[position] != rune('\n') {
 						goto l1314
 					}
-					goto l1312
+					position++
+					goto l1309
 				l1314:
-					position, tokenIndex = position1314, tokenIndex1314
+					position, tokenIndex = position1309, tokenIndex1309
+					if buffer[position] != rune('\f') {
+						goto l1315
+					}
+					position++
+					goto l1309
+				l1315:
+					position, tokenIndex = position1309, tokenIndex1309
+					if buffer[position] != rune('\v') {
+						goto l1307
+					}
+					position++
 				}
-				add(ruleEND, position1313)
+			l1309:
+				add(ruleOtherSpace, position1308)
 			}
 			return true
-		l1312:
-			position, tokenIndex = position1312, tokenIndex1312
+		l1307:
+			position, tokenIndex = position1307, tokenIndex1307
+			return false
+		},
+		/* 158 END <- <!.> */
+		func() bool {
+			position1316, tokenIndex1316 := position, tokenIndex
+			{
+				position1317 := position
+				{
+					position1318, tokenIndex1318 := position, tokenIndex
+					if !matchDot() {
+						goto l1318
+					}
+					goto l1316
+				l1318:
+					position, tokenIndex = position1318, tokenIndex1318
+				}
+				add(ruleEND, position1317)
+			}
+			return true
+		l1316:
+			position, tokenIndex = position1316, tokenIndex1316
 			return false
 		},
 	}

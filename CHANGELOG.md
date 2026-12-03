@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## [v1.15.2] - 2026-12-03 Thu
+
+* Fix [#306]: parse the glued lowercase `l'` author prefix, e.g.
+  `Hesperoburhinus bistriatus vocifer (l'Herminier, 1837)`.
+* Fix [#306]: parse Welsh circumflex letters (ŵ, ŷ, Ŵ, Ŷ) in author names, e.g.
+  `Grallaria milleri gilesi Salaman, Donegan & Prŷs-Jones, 2009`.
+* Update: Go modules.
+
 ## [v1.15.1] - 2026-10-07 Wed
 
 * Add: better organize the main test file.
@@ -606,6 +614,7 @@
 
 This document follows [changelog guidelines]
 
+[v1.15.2]: https://github.com/gnames/gnparser/compare/v1.15.1...v1.15.2
 [v1.15.1]: https://github.com/gnames/gnparser/compare/v1.15.0...v1.15.1
 [v1.15.0]: https://github.com/gnames/gnparser/compare/v1.14.2...v1.15.0
 [v1.14.2]: https://github.com/gnames/gnparser/compare/v1.14.1...v1.14.2
