@@ -74,6 +74,7 @@ const (
 	YearQuestionWarn
 	YearRangeWarn
 	YearSqBracketsWarn
+	IncertaeSedisSubgenusWarn
 )
 
 var warningMap = map[Warning]string{
@@ -141,6 +142,7 @@ var warningMap = map[Warning]string{
 	YearQuestionWarn:                      "Year with question mark",
 	YearRangeWarn:                         "Years range",
 	YearSqBracketsWarn:                    "Year with square brackets",
+	IncertaeSedisSubgenusWarn:             "Ignored incertae sedis subgenus annotation",
 }
 
 var warningStrMap = func() map[string]Warning {
@@ -217,6 +219,7 @@ var WarningQualityMap = map[Warning]int{
 	YearQuestionWarn:                      2,
 	YearRangeWarn:                         3,
 	YearSqBracketsWarn:                    3,
+	IncertaeSedisSubgenusWarn:             2,
 }
 
 // QualityWarning is and object that contains the warning and its
