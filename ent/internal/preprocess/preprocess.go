@@ -123,6 +123,13 @@ var ofWordRe = regexp.MustCompile(
 	`\s+(of[\W_]).*$`,
 )
 
+// Only recognize an incertae sedis annotation in the subgenus position,
+// between a genus and a specific epithet. Other occurrences are still rejected
+// by NoParse.
+var incertaeSedisSubgenusRe = regexp.MustCompile(
+	`^\s*\p{Lu}[\p{L}\p{M}.'’-]*\s*(\(\s*(?i:incertae\s+sedis)\s*\))\s+\p{Ll}[\p{Ll}\p{M}'’-]+(?:\s|$|\()`,
+)
+
 var dagger = []byte("†")
 
 // Preprocessor structure keeps state of the preprocessor results.
@@ -136,6 +143,9 @@ type Preprocessor struct {
 	Body        []byte
 	Tail        []byte
 	Ambiguous   ambiguous
+
+	// IncertaeSedisSubgenus indicates a blanked subgenus-position annotation.
+	IncertaeSedisSubgenus bool
 }
 
 type ambiguous struct {
@@ -169,6 +179,10 @@ func Preprocess(ppr *preparser.PreParser, bs []byte) *Preprocessor {
 		return pr
 	}
 
+	// A parenthetical incertae sedis between genus and species is an
+	// annotation, not a reason to discard the entire name.
+	pr.IncertaeSedisSubgenus = ignoreIncertaeSedisSubgenus(bs)
+
 	// check for unparseable names
 	pr.NoParse = NoParse(bs[0:i])
 	if isException(words, NoParseException) {
@@ -199,6 +213,31 @@ func Preprocess(ppr *preparser.PreParser, bs []byte) *Preprocessor {
 	pr.Body = bs[0:i]
 	pr.Tail = bs[i:]
 	return pr
+}
+
+// ignoreIncertaeSedisSubgenus blanks the marker in place so that the byte
+// offsets of the remaining words are preserved and the original name-string
+// can still be returned verbatim.
+func ignoreIncertaeSedisSubgenus(bs []byte) bool {
+	// Most names do not contain this marker. Avoid running a regular
+	// expression for every name (or every parenthesized author).
+	i := bytes.IndexByte(bs, '(')
+	if i < 0 {
+		return false
+	}
+	candidate := bytes.TrimSpace(bs[i+1:])
+	const prefix = "incertae"
+	if len(candidate) < len(prefix) || !bytes.EqualFold(candidate[:len(prefix)], []byte(prefix)) {
+		return false
+	}
+	loc := incertaeSedisSubgenusRe.FindSubmatchIndex(bs)
+	if loc == nil {
+		return false
+	}
+	for i := loc[2]; i < loc[3]; i++ {
+		bs[i] = ' '
+	}
+	return true
 }
 
 func hasDagger(bs []byte) bool {

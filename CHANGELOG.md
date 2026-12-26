@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+* Fix [#278]: parse names with parenthetical `incertae sedis` in the subgenus
+  position, ignoring the annotation with a quality-2 warning.
+
 ## [v1.15.3] - 2026-12-03 Thu
 
 * Fix [#306]: parse the glued lowercase `l'` author prefix, e.g.
@@ -746,6 +749,7 @@ This document follows [changelog guidelines]
 [#282]: https://github.com/gnames/gnparser/issues/282
 [#280]: https://github.com/gnames/gnparser/issues/280
 [#279]: https://github.com/gnames/gnparser/issues/279
+[#278]: https://github.com/gnames/gnparser/issues/278
 [#271]: https://github.com/gnames/gnparser/issues/271
 [#270]: https://github.com/gnames/gnparser/issues/270
 [#269]: https://github.com/gnames/gnparser/issues/269

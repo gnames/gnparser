@@ -23,6 +23,7 @@ Parsing finished without detecting any problems.
 - Emend authors are not required
 - `ex` authors are not required
 - Hybrid formula
+- Ignored incertae sedis subgenus annotation
 - Infraspecific rank other than subspecies (ICZN Art. 45.6)
 - Misplaced basionym year
 - More than one infraspecific epithet (ICZN Art. 5.2)

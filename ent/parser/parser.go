@@ -124,6 +124,9 @@ func (p *Engine) PreprocessAndParse(
 	if preproc.Underscore {
 		p.addWarn(parsed.SpaceNonStandardWarn)
 	}
+	if preproc.IncertaeSedisSubgenus {
+		p.addWarn(parsed.IncertaeSedisSubgenusWarn)
+	}
 	err := p.Parse()
 
 	if err != nil {
